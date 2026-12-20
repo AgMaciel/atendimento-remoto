@@ -6,7 +6,7 @@ import 'package:flutter_callkit_incoming/entities/entities.dart';
 import 'package:flutter_callkit_incoming/flutter_callkit_incoming.dart';
 import 'core/theme/app_theme.dart';
 import 'features/atendimento/presentation/call_controller.dart';
-import 'features/atendimento/presentation/pages/incoming_call_page.dart';
+import 'features/auth/presentation/pages/login_page.dart';
 
 /// Handler de push em background (app fechado/minimizado).
 /// Precisa ser uma top-level function.
@@ -107,7 +107,7 @@ class _AtendimentoAppState extends ConsumerState<AtendimentoApp> {
     return MaterialApp(
       title: 'Atendimento remoto',
       theme: appTheme,
-      home: const IncomingCallPage(),
+      home: const LoginPage(),
     );
   }
 }
